@@ -67,6 +67,8 @@
  ****
 
 **🔴 특징**
+<img width="677" alt="image" src="https://github.com/GDSC-CUK-2nd-Spring/Spring_basic2/assets/155284295/5f47969d-3c47-468f-af51-e7ea6ba1b239">
+
 
 **자동 설정 : `@EnableAutoConfiguration` 어노테이션을 통해 스프링 애플리케이션의 많은 부분을 자동으로 설정가능**
 
